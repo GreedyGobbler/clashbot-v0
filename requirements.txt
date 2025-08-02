@@ -1,7 +1,7 @@
-ultralytics==8.0.192
+ultralytics
 opencv-python
-screeninfo
-pyautogui
-torch
 numpy
-tk
+mss
+pywinctl
+pytesseract
+pillow
